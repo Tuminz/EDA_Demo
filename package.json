@@ -1,0 +1,15 @@
+{
+  "name": "eda-demo",
+  "version": "1.0.0",
+  "main": "producer.js",
+  "license": "MIT",
+  "scripts": {
+    "start:producer": "node producer.js",
+    "start:log": "node consumer.log.js",
+    "start:notify": "node consumer.notify.js"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.3",
+    "express": "^4.19.0"
+  }
+}
